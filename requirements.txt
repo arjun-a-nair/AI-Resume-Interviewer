@@ -1,0 +1,6 @@
+
+customtkinter
+pypdf
+google-genai
+matplotlib
+reportlab
